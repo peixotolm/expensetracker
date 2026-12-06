@@ -1,0 +1,11 @@
+id,date,category,amount,description,status
+13,2023-12-12,FOOD,233.35,"This is a test",ACTIVE
+14,2023-12-12,HOUSING,99.35,"This is the first expense",ACTIVE
+15,2023-12-12,TRANSPORT,500.35,"This is the third expense",ACTIVE
+16,2024-12-12,OTHER,500.35,"This is the third expense",DELETED
+17,2023-12-30,HOUSING,500.00,"test description",ACTIVE
+18,2023-12-20,HOUSING,50.00,"test description",ACTIVE
+19,2023-12-20,HOUSING,50.00,"test description",ACTIVE
+20,2023-12-20,HOUSING,50.00,"test description",DELETED
+21,2023-12-20,HOUSING,50.00,"test description",ACTIVE
+22,2099-12-20,HOUSING,50.00,"test description",ACTIVE
